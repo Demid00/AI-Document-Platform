@@ -1,0 +1,32 @@
+{
+  "company": "Google coop",
+  "industry": "Retail",
+  "deal_value": 1500000,
+  "segment": "enterprise",
+  "stage": "discovery",
+  "probability": 65,
+  "stakeholders": [
+    {
+      "name": "Иван Петров",
+      "role": "CFO",
+      "influence": "high",
+      "concerns": ["TCO", "окупаемость", "финансовые риски"]
+    },
+    {
+      "name": "Демид Бабиков", 
+      "role": "IT Director",
+      "influence": "medium",
+      "concerns": ["интеграция 1С", "disruption", "SLA"]
+    }
+  ],
+  "pain_points": [
+    "Высокий TCO логистики (3.6млн/год)",
+    "Риск disruption бизнес-процессов", 
+    "Консервативный подход к изменениям"
+  ],
+  "budget": {
+    "approved": 1200000,
+    "timeline": "Q2 2026"
+  },
+  "competitors": ["Складовик", "Логика", "1С:Склад"]
+}
